@@ -1,7 +1,7 @@
 Welcome to the math-314-project wiki!
 
 our goals:
-* Implement the function required in math 314 classes.
+* Implement the function required in math 314 course.
 * list of functions:
 1. section 4.2    |    Base b expansion
 2. section 4.2    |    Add
